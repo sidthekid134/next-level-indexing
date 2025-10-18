@@ -12,7 +12,8 @@ import SwiftData
 struct Next_LevelApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            ChocolateSection.self,
+            ChocolateItem.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
@@ -22,10 +23,17 @@ struct Next_LevelApp: App {
             fatalError("Could not create ModelContainer: \(error)")
         }
     }()
+    
+    init() {
+        // Sync seed data on app launch
+        let context = sharedModelContainer.mainContext
+        try? SeedDataLoader.loadSeed(into: context)
+    }
 
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .preferredColorScheme(.light)
         }
         .modelContainer(sharedModelContainer)
     }

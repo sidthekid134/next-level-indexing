@@ -1,0 +1,870 @@
+{
+    "source": "Neuhaus booklet (user photos) + prior extracted site data",
+    "sections": [
+        {
+            "name": "Irrésistibles",
+            "description": {
+                "en": "Hand-crafted iconic cocoa bases created by Jean Neuhaus Jr. in 1958; a symphony of taste and texture with their distinctive triangular shape.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Caprice",
+                    "description": {
+                        "en": "Nougatine coated with dark chocolate filled with vanilla-flavored fresh cream."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw1731e47b/Pralines/Pralines%20transparent/5020361%20Caprice%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Désir 64% Cocoa",
+                    "description": {
+                        "en": "Nougatine coated with 64% dark chocolate filled with smooth dark-chocolate ganache and a hint of roasted hazelnut."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw45daca5d/Pralines/Pralines%20transparent/5020363%20Desir%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Tentation",
+                    "description": {
+                        "en": "Nougatine coated with milk chocolate filled with vanilla butter cream."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwc7da1947/Pralines/Pralines%20transparent/5021208%20Tentation%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Séduction",
+                    "description": {
+                        "en": "Nougatine coated with dark chocolate filled with coffee butter cream."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwfa00fefc/Pralines/Pralines%20transparent/5020365%20Seduction%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Plaisir",
+                    "description": {
+                        "en": "Nougatine coated with milk chocolate filled with gianduja and hazelnut pieces."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw99a8594e/Pralines/Pralines%20transparent/5020362%20Plaisir%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Frisson",
+                    "description": {
+                        "en": "Nougatine coated with dark chocolate filled with coffee butter cream, topped with crisp pearls."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw6a08c772/Pralines/Pralines%20transparent/5020364%20Frisson%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Folie",
+                    "description": {
+                        "en": "Nougatine coated with dark chocolate filled with hazelnut praliné; crunchy garnish on top."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dweee221a5/Pralines/Pralines%20transparent/5020366%20Folie%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Émotion",
+                    "description": {
+                        "en": "Nougatine coated with white chocolate filled with lemon-yuzu cream."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw2e38ac15/Pralines/Pralines%20transparent/5022835%20Emotion%20-%20GB%20-%204145x4145px.png?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Délice",
+                    "description": {
+                        "en": "Nougatine coated with milk chocolate filled with coconut butter cream."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Manons",
+            "description": {
+                "en": "Classic Belgian ‘Manon’ creations with butter cream and praliné variations.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Manon Choco Vanille",
+                    "description": {
+                        "en": "Vanilla butter cream on praliné, enrobed in dark chocolate."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw392609e1/Pralines/Pralines%20transparent/5021136%20Manon%20Chocovanille%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Manon Noir",
+                    "description": {
+                        "en": "Butter cream with coffee atop praliné, enrobed in dark chocolate."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw87975d83/Pralines/Pralines%20transparent/5021134%20Manon%20Noir%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Manon Lait",
+                    "description": {
+                        "en": "Butter cream with coffee atop praliné, enrobed in milk chocolate."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw227f5282/Pralines/Pralines%20transparent/5021135%20Manon%20Lait%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Manon Choco Café",
+                    "description": {
+                        "en": "Chocolate-coffee butter cream on praliné; dark chocolate enrobing."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwa7f4ab6d/Pralines/Pralines%20transparent/5021138%20Manon%20Chococafe%20Closed%20-%20GB%20-%20300x300px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Manon Sucre Vanille",
+                    "description": {
+                        "en": "Vanilla butter cream on praliné with a crunchy sugar shell."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Manon Sucre Café",
+                    "description": {
+                        "en": "Coffee butter cream on praliné with a crunchy sugar shell."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Caramel",
+            "description": {
+                "en": "Silky caramels in classic Neuhaus styles.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Divine",
+                    "description": {
+                        "en": "Salted caramel ganache in milk chocolate."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw4694c3af/Pralines/Pralines%20transparent/5020808%20Divine%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Galerie",
+                    "description": {
+                        "en": "Caramel ganache with fleur de sel on a fine layer of praliné."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwadfde3a8/Pralines/Small-5024016%20-%20Galerie_closed_620px%20(1).jpg?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Pierre",
+                    "description": {
+                        "en": "Soft caramel cream in a dark chocolate shell."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Prestige",
+                    "description": {
+                        "en": "Caramel centre in milk chocolate."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwf9c3c807/Pralines/Small-5023998%20-%20Prestige_closed_620px.jpg?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Cornets",
+            "description": {
+                "en": "Signature gianduja cones with melt-in-the-mouth texture.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Cornet Doré",
+                    "description": {
+                        "en": "Golden cone filled with smooth hazelnut gianduja."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw8e0eb021/Pralines/Pralines%20transparent/5021130%20Cornet%20Dore%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Cornet Fondant",
+                    "description": {
+                        "en": "Dark chocolate cone with rich gianduja filling."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwb69d6b4a/Pralines/Pralines%20transparent/4023733_Cornet-fondant_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Cornet Noisettes",
+                    "description": {
+                        "en": "Gianduja cone with extra hazelnut paste."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Praliné",
+            "description": {
+                "en": "Classic almond and hazelnut pralinés in house styles.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Cœur Praliné",
+                    "description": {
+                        "en": "Almond and hazelnut praliné."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw7460e49f/Pralines/Small-5024017%20Coeur%20praline_closed_620px%20(1).jpg?sw=200",
+                    "allergies": [
+                        "almond",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Neuhaus Lait",
+                    "description": {
+                        "en": "Smooth almond praliné."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw8e66741f/Pralines/Pralines%20transparent/4024016_Neuhaus-lait_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "almond",
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Neuhaus Fondant",
+                    "description": {
+                        "en": "Soft hazelnut praliné."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwf446da3d/Pralines/Pralines%20transparent/4023996_Neuhaus-fondant_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Albert",
+                    "description": {
+                        "en": "Hazelnut praliné with a roasted caramelized hazelnut."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwe2d1c22a/Pralines/Pralines%20transparent/4024010_Albert_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Mathilde",
+                    "description": {
+                        "en": "Praliné with hazelnuts and hop."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw09e30cb1/Pralines/Pralines%20transparent/5021992%20Mathilde%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Philippe",
+                    "description": {
+                        "en": "Crunchy praliné with honey and Belgian waffles."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw68c7a8b9/Pralines/Pralines%20transparent/5021991%20Philippe%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut",
+                        "gluten"
+                    ]
+                },
+                {
+                    "name": "Brillant",
+                    "description": {
+                        "en": "Praliné with puffed rice."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwec84be17/Pralines/Pralines%20transparent/4024018_Brillant-milk_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Diamant",
+                    "description": {
+                        "en": "Gianduja with caramelised hazelnuts."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw537d83da/Pralines/Pralines%20transparent/4024018_Diamant_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Frédéric",
+                    "description": {
+                        "en": "Praliné with Arabica coffee."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwfcb8ee48/Pralines/Pralines%20transparent/4024001_Frederic_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Suzanne",
+                    "description": {
+                        "en": "Raspberry praliné on a fine layer of praliné."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw3b357449/Pralines/Small-5023993%20Suzanne%2071-_closed_620px%20(1).jpg?sw=200",
+                    "allergies": [
+                        "hazelnut",
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Dôme",
+                    "description": {
+                        "en": "Hazelnut praliné with roasted sesame."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw6d8d8aba/Pralines/Pralines%20transparent/4024020_Dome-white_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut",
+                        "sesame"
+                    ]
+                },
+                {
+                    "name": "Galerie (duplicate removed)",
+                    "description": {
+                        "en": "Moved to Caramel section."
+                    },
+                    "image_url": null,
+                    "allergies": []
+                }
+            ]
+        },
+        {
+            "name": "Gianduja",
+            "description": {
+                "en": "Silky hazelnut-chocolate blends with fine grind and melt.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Bloc Gianduja",
+                    "description": {
+                        "en": "Pure gianduja."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwbe7cd670/Pralines/Pralines%20transparent/5021214%20Bloc%20Gianduja%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Astrid",
+                    "description": {
+                        "en": "Classic gianduja with refined hazelnut profile."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Pagode",
+                    "description": {
+                        "en": "Layered gianduja specialty."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Ganache",
+            "description": {
+                "en": "Chocolate creams made with fresh butter for a smooth, intense texture.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Criollo 45%",
+                    "description": {
+                        "en": "Milk chocolate ganache with fresh butter."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw9a3123b2/Pralines/Pralines%20transparent/4023989_Criollo-milk_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Criollo 80%",
+                    "description": {
+                        "en": "Intense extra dark chocolate ganache with fresh butter."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwc0aac3af/Pralines/Pralines%20transparent/5000269%20Criollo%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Trillion 64%",
+                    "description": {
+                        "en": "Dark ganache 64% with a ristretto coffee note."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwa04f5072/Pralines/Pralines%20transparent/4023994_Trillion-dark_closed_1000px.png?sw=200",
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Art Nouveau 64%",
+                    "description": {
+                        "en": "Dark ganache with a hint of grilled hazelnuts."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dw5a070b1e/Pralines/Pralines%20transparent/5022683%20Artnouveau%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Jade",
+                    "description": {
+                        "en": "Honey ganache with pieces of walnut."
+                    },
+                    "image_url": "https://www.neuhauschocolates.com/dw/image/v2/BFRH_PRD/on/demandware.static/-/Sites-neuhaus-catalog-master/default/dwb891e88e/Pralines/Pralines%20transparent/5022681%20Jade%20Closed%20-%20GB%20-%201000x1000px.png?sw=200",
+                    "allergies": [
+                        "milk",
+                        "walnut"
+                    ]
+                },
+                {
+                    "name": "Violetta",
+                    "description": {
+                        "en": "Dark chocolate ganache subtly infused with violet aroma."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Suzanne 71%",
+                    "description": {
+                        "en": "Dark chocolate ganache with raspberry notes and praliné base."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk",
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Bonbon 13",
+                    "description": {
+                        "en": "Silky dark ganache with gentle floral and roasted cocoa undertones."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Jean 72%",
+                    "description": {
+                        "en": "Refined dark ganache (72% cacao) with balanced bitterness and butter finish."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Louise 45%",
+                    "description": {
+                        "en": "Milk chocolate ganache with caramelized undertones and smooth texture."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Sommelier Earl Grey",
+                    "description": {
+                        "en": "Dark ganache infused with Earl Grey tea for a fragrant citrus finish."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Terre de Colombie N°3",
+                    "description": {
+                        "en": "Single-origin Colombian dark ganache highlighting fruity cocoa notes."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Confectionery",
+            "description": {
+                "en": "House specialties and seasonal confections.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Cerisette",
+                    "description": {
+                        "en": "Whole cherry in liqueur enrobed in dark chocolate."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "alcohol"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Truffles",
+            "description": {
+                "en": "Fresh butter truffles named after the mushroom; delicate centers with fine coatings.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Classic",
+                    "description": {
+                        "en": "Butter cream coated with milk chocolate and cocoa powder."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Dark",
+                    "description": {
+                        "en": "Butter cream coated with dark chocolate and cocoa powder."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Marc de Champagne",
+                    "description": {
+                        "en": "Butter cream infused with Marc de Champagne and dusted with sugar."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk",
+                        "alcohol"
+                    ]
+                },
+                {
+                    "name": "Tiramisu",
+                    "description": {
+                        "en": "Mascarpone-style butter cream with coffee notes, chocolate flake coating."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Cappuccino",
+                    "description": {
+                        "en": "Coffee butter cream, milk-chocolate coating, cocoa dusting."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Cognac",
+                    "description": {
+                        "en": "Butter cream with cognac, dark-chocolate coating."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk",
+                        "alcohol"
+                    ]
+                },
+                {
+                    "name": "Speculoos Cheesecake",
+                    "description": {
+                        "en": "Butter cream with Belgian speculoos; biscuit crumb coating."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk",
+                        "gluten"
+                    ]
+                },
+                {
+                    "name": "Waffle",
+                    "description": {
+                        "en": "Butter cream with caramelized waffle notes; crisp coating."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk",
+                        "gluten"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Bonbon",
+            "description": {
+                "en": "Pralinés reinvented for on-the-go enjoyment.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Salted Caramel",
+                    "description": {
+                        "en": "Salted caramel center in chocolate shell."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Crunchy Nuts",
+                    "description": {
+                        "en": "Praliné with crunchy nut inclusions."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                },
+                {
+                    "name": "Cookie",
+                    "description": {
+                        "en": "Praliné with cookie pieces in a chocolate cube."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "hazelnut",
+                        "gluten"
+                    ]
+                },
+                {
+                    "name": "Moelleux",
+                    "description": {
+                        "en": "Soft caramel center in chocolate shell."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "milk"
+                    ]
+                },
+                {
+                    "name": "Gianduja Nougat",
+                    "description": {
+                        "en": "Soft gianduja with nougat inclusions."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "hazelnut"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Marzipan",
+            "description": {
+                "en": "Almond-paste specialties with delicate textures and unique flavors.",
+                "fr": null,
+                "nl": null,
+                "de": null
+            },
+            "items": [
+                {
+                    "name": "Cannastas 50% Almonds",
+                    "description": {
+                        "en": "High-almond marzipan dome with chocolate base."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "almond"
+                    ]
+                },
+                {
+                    "name": "Trio",
+                    "description": {
+                        "en": "Layered marzipan trio in chocolate."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "almond"
+                    ]
+                },
+                {
+                    "name": "Buchette 50% Almonds",
+                    "description": {
+                        "en": "Marzipan bar with 50% almonds, thin chocolate coat."
+                    },
+                    "image_url": null,
+                    "allergies": [
+                        "almond"
+                    ]
+                }
+            ]
+        }
+    ],
+    "allergy_glossary": {
+        "milk": {
+            "en": "Contains milk or milk-derived ingredients.",
+            "fr": "Contient du lait ou des produits laitiers.",
+            "nl": "Bevat melk of melkbestanddelen.",
+            "de": "Enthält Milch oder Milchbestandteile."
+        },
+        "soy": {
+            "en": "Contains soy or soy-derived ingredients.",
+            "fr": "Contient du soja ou des produits dérivés du soja.",
+            "nl": "Bevat soja of sojaproducten.",
+            "de": "Enthält Soja oder Sojaprodukte."
+        },
+        "hazelnut": {
+            "en": "Contains hazelnuts or hazelnut derivatives.",
+            "fr": "Contient des noisettes ou des produits à base de noisettes.",
+            "nl": "Bevat hazelnoten of afgeleide producten.",
+            "de": "Enthält Haselnüsse oder daraus hergestellte Erzeugnisse."
+        },
+        "almond": {
+            "en": "Contains almonds.",
+            "fr": "Contient des amandes.",
+            "nl": "Bevat amandelen.",
+            "de": "Enthält Mandeln."
+        },
+        "pecan": {
+            "en": "Contains pecans.",
+            "fr": "Contient des noix de pécan.",
+            "nl": "Bevat pecannoten.",
+            "de": "Enthält Pekannüsse."
+        },
+        "walnut": {
+            "en": "Contains walnuts.",
+            "fr": "Contient des noix.",
+            "nl": "Bevat walnoten.",
+            "de": "Enthält Walnüsse."
+        },
+        "sesame": {
+            "en": "Contains sesame seeds.",
+            "fr": "Contient du sésame.",
+            "nl": "Bevat sesamzaad.",
+            "de": "Enthält Sesamsamen."
+        },
+        "egg": {
+            "en": "Contains egg or egg-derived ingredients.",
+            "fr": "Contient des œufs ou des produits à base d'œufs.",
+            "nl": "Bevat ei of eiproducten.",
+            "de": "Enthält Ei oder Eiprodukte."
+        },
+        "gluten": {
+            "en": "Contains gluten or gluten-containing grains.",
+            "fr": "Contient du gluten.",
+            "nl": "Bevat gluten.",
+            "de": "Enthält Gluten."
+        },
+        "alcohol": {
+            "en": "Contains alcohol or traces of alcohol.",
+            "fr": "Contient de l'alcool.",
+            "nl": "Bevat alcohol.",
+            "de": "Enthält Alkohol."
+        }
+    }
+}
